@@ -2,9 +2,7 @@
 
 A descriptive analytics and data integration project examining how Massachusetts loan default risk relates to both borrower-level credit characteristics and community-level socioeconomic conditions. The project combines LendingClub's 2019 loan data with U.S. Census Bureau American Community Survey (ACS) indicators at the ZIP3 level to test whether place-based factors add incremental signal beyond traditional credit features.
 
-**Course:** Introduction to Data Analytics (MSBA, Fall 2025)
-**Section / Team:** A01
-**Institution:** Boston University, Questrom School of Business
+MSBA course project, Boston University Questrom School of Business (Introduction to Data Analytics, Fall 2025)
 
 ## Team Members
 
