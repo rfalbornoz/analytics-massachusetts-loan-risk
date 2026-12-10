@@ -90,3 +90,6 @@ As a member of Team A01, my contributions to this project were:
 - [Loan Default Risk Prediction](https://github.com/rfalbornoz/loan-default-risk-prediction): supervised ML pipeline (logistic regression, decision tree, random forest, XGBoost) on LendingClub data for New England and New York (team project); a follow-on predictive extension of this work, so the two projects together cover the descriptive-to-predictive arc on related data.
 - [Mortgage Prepayment Across Rate Regimes](https://github.com/rfalbornoz/mortgage-prepayment-rate-regimes): individual capstone research paper modeling voluntary prepayment on Freddie Mac loan-level data (2018 and 2020 vintages) with a cross-regime model transfer test.
 - [European Pharmaceutical R&D Analysis](https://github.com/rfalbornoz/european-pharmaceutical-rd-analysis): unsupervised learning and statistical testing on EMA drug-authorization data (team project).
+- [GPU Utilization in an AI Data Center](https://github.com/rfalbornoz/gpu-utilization-ai-data-center): PySpark analysis of Alibaba's GPU cluster trace (535 million rows) on Google Cloud Dataproc, with a prediction model and a consolidation cost model with stress test (team project).
+
+Full list of projects: [github.com/rfalbornoz](https://github.com/rfalbornoz)
